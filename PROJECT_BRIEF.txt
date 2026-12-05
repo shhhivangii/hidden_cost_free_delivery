@@ -1,0 +1,15 @@
+PROJECT: The Hidden Cost of Free Delivery
+
+Question: Under what order conditions does free delivery create negative contribution margin?
+
+Core output:
+- Order-level contribution calculation
+- EDA by basket size, distance, zone and delivery mode
+- Loss-making order classification
+- Leakage-aware model evaluation
+- Minimum basket free-delivery policy simulator
+
+Dataset: 4,000 synthetic orders. This is an educational dataset, not real company data.
+
+Simplified contribution:
+product margin + delivery fee - delivery cost - packaging - payment cost - support cost - platform-funded discount.
